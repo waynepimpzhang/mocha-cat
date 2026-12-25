@@ -1,0 +1,1 @@
+self.ROOM_MUSIC = [];
