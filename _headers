@@ -1,0 +1,8 @@
+# 遊戲檔案的網址都帶版本號，更新時網址會變，所以可以留久一點
+/assets/*
+  Cache-Control: public, max-age=604800
+/room/assets/*
+  Cache-Control: public, max-age=604800
+# 測試網址不要被搜尋到，正式的是 mocha.waynegabe.cv
+https://mocha-cat.pages.dev/*
+  X-Robots-Tag: noindex
