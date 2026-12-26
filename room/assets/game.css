@@ -95,3 +95,5 @@ input[type=text] { width:100%; height:48px; padding:0 16px; border:1px solid var
 .radio { display:grid; gap:16px } .radio .now { min-height:48px } .radio .now b { display:block; font-size:17px; line-height:26px; font-weight:600 } .radio .now .sub { display:block; min-height:20px }
 .radio .keys { display:flex; align-items:center; gap:8px } .radio .keys .btn { width:48px; min-width:48px; height:48px; padding:0; display:grid; place-items:center } .radio .seg { display:flex; gap:4px } .radio .seg button { height:48px; min-width:64px; padding:0 16px; border-radius:12px } .radio .seg button[aria-pressed=true]:not(:disabled) { background:var(--raise); font-weight:600 } .radio button:disabled { opacity:.4; cursor:default }
 .radio .vol { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:48px; border-top:1px solid var(--line); padding-top:8px } .radio a.sub { justify-self:start; padding:8px 0; text-underline-offset:4px }
+#say.go.on { pointer-events:auto; cursor:pointer }
+#say.go small { text-decoration:underline; text-underline-offset:3px }

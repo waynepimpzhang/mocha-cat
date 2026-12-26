@@ -27,6 +27,7 @@ body.clean .ui { opacity:0; visibility:hidden; pointer-events:none }
 #say { position:fixed; left:50%; bottom:calc(104px + env(safe-area-inset-bottom)); transform:translate(-50%,4px); max-width:min(560px,calc(100vw - 32px)); padding:8px 16px; background:var(--bg); border-radius:12px; box-shadow:var(--sh); opacity:0; visibility:hidden; transition:opacity .28s var(--e), transform .28s var(--e), visibility .28s; text-align:center; text-wrap:balance; pointer-events:none }
 #say.on { opacity:1; visibility:visible; transform:translate(-50%,0) }
 @media (min-width:760px) and (min-height:521px) { body:not(.busy) #say.up { bottom:auto; top:16px } }
+#say.go.on { pointer-events:auto; cursor:pointer } #say.go small { text-decoration:underline; text-underline-offset:3px }
 #say.on.dim { opacity:0; visibility:hidden }
 #say small { display:block; font-size:13px; line-height:20px; color:var(--sub) }
 
@@ -41,7 +42,7 @@ body.clean .ui { opacity:0; visibility:hidden; pointer-events:none }
 #hand { position:fixed; left:0; top:0; width:64px; height:64px; pointer-events:none; opacity:0; transition:opacity .16s var(--e); z-index:3 }
 #hand svg { display:block; transform-origin:50% 60%; transform:rotate(-14deg) scale(.86); transition:transform .22s var(--e); filter:drop-shadow(0 3px 4px rgba(31,27,22,.28)) } #hand path { fill:#f7ecdd; stroke:#6b5646; stroke-width:1.6; stroke-linejoin:round }
 #hand.pat svg { animation:pat .26s var(--e) } @keyframes pat { 0% { transform:rotate(-14deg) translateY(-9px) scale(.88) } 45% { transform:rotate(-5deg) translateY(4px) scale(.80,.74) } 100% { transform:rotate(-8deg) scale(.8) } }
-#hand.on { opacity:1 } #hand.down svg { transform:rotate(-8deg) scale(.8) }
+#hand.on { opacity:1 } #hand.on.clear { opacity:0 } #hand.down svg { transform:rotate(-8deg) scale(.8) }
 
 #lids { position:fixed; inset:0; pointer-events:none; z-index:4 } #lids i { position:absolute; left:-20%; width:140%; height:62%; background:#120f0d; border-radius:0 0 50% 50% / 0 0 18% 18% } #lids i:first-child { top:0; transform:translateY(-101%) } #lids i:last-child { bottom:0; border-radius:50% 50% 0 0 / 18% 18% 0 0; transform:translateY(101%) }
 #fade { position:fixed; inset:0; background:#120f0d; opacity:0; pointer-events:none; z-index:2; transition:opacity .32s ease }

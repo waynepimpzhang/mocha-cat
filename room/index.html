@@ -2,13 +2,36 @@
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1c1a18">
-<title>貓的房間</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 5l6 5h8l6-5v14a10 9 0 0 1-20 0z' fill='%23c9783a'/%3E%3Ccircle cx='12' cy='17' r='1.8' fill='%231f1b16'/%3E%3Ccircle cx='20' cy='17' r='1.8' fill='%231f1b16'/%3E%3C/svg%3E">
-<meta name="files" content="assets/game.js?v=12260724,assets/game.css?v=12260724,assets/room_geo.js?v=12260724,assets/room_tex.js?v=12260724,assets/room_light.js?v=12260724,assets/sounds.js?v=12260724,assets/music/list.js?v=12260724">
-<link rel="stylesheet" href="assets/game.css?v=12260724">
+<title>摩卡的客廳｜打開網頁就能嚕貓的 3D 小遊戲</title>
+<!--seo-->
+<meta name="description" content="午後的客廳裡，橘貓摩卡在等你。摸摸牠、餵飯、換水、陪牠玩手電筒和猜杯子，走進那扇門，還能到雲上的花園。免費、免下載，手機和電腦打開就能玩。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://mocha.waynegabe.cv/room/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="摩卡的雲上花園">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://mocha.waynegabe.cv/room/">
+<meta property="og:title" content="摩卡的客廳｜打開網頁就能嚕貓的 3D 小遊戲">
+<meta property="og:description" content="午後的客廳裡，橘貓摩卡在等你。摸摸牠、餵飯、換水、陪牠玩手電筒和猜杯子，走進那扇門，還能到雲上的花園。免費、免下載，手機和電腦打開就能玩。">
+<meta property="og:image" content="https://mocha.waynegabe.cv/room/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="橘貓摩卡坐在客廳的蓆子上，陽光從窗戶照進來">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="摩卡的客廳｜打開網頁就能嚕貓的 3D 小遊戲">
+<meta name="twitter:description" content="午後的客廳裡，橘貓摩卡在等你。摸摸牠、餵飯、換水、陪牠玩手電筒和猜杯子，走進那扇門，還能到雲上的花園。免費、免下載，手機和電腦打開就能玩。">
+<meta name="twitter:image" content="https://mocha.waynegabe.cv/room/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "摩卡的客廳", "url": "https://mocha.waynegabe.cv/room/", "description": "午後的客廳裡，橘貓摩卡在等你。摸摸牠、餵飯、換水、陪牠玩手電筒和猜杯子，走進那扇門，還能到雲上的花園。免費、免下載，手機和電腦打開就能玩。", "image": "https://mocha.waynegabe.cv/room/og.jpg", "inLanguage": "zh-Hant-TW", "genre": "寵物互動", "gamePlatform": "網頁瀏覽器", "applicationCategory": "GameApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}}</script>
+<!--/seo-->
+<meta name="files" content="assets/game.js?v=12261251,assets/game.css?v=12261251,assets/room_geo.js?v=12261251,assets/room_tex.js?v=12261251,assets/room_light.js?v=12261251,assets/sounds.js?v=12261251,assets/music/list.js?v=12261251">
+<link rel="stylesheet" href="assets/game.css?v=12261251">
 </head>
 <body>
 <!--veil--><style>#veil{position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden;visibility:hidden;opacity:0;--x:50%;--y:46%;--r:0px;-webkit-mask-image:radial-gradient(circle at var(--x) var(--y),#000 0,rgba(0,0,0,.94) calc(var(--r)*.42),rgba(0,0,0,.55) calc(var(--r)*.70),transparent var(--r));mask-image:radial-gradient(circle at var(--x) var(--y),#000 0,rgba(0,0,0,.94) calc(var(--r)*.42),rgba(0,0,0,.55) calc(var(--r)*.70),transparent var(--r))}#veil.on{visibility:visible;opacity:1;pointer-events:auto}#veil.full{-webkit-mask-image:none;mask-image:none}#veil.day{background:radial-gradient(120% 90% at 50% 44%,#fffaf0 0,#fdf4e2 46%,#f4ecdc 100%)}#veil.dusk{background:radial-gradient(120% 90% at 50% 46%,#fff3d6 0,#f8e2b4 48%,#e9cd9a 100%)}#veil.night{background:radial-gradient(110% 80% at 50% 38%,#5d76a6 0,#33476f 44%,#1b2744 100%)}#veil i{position:absolute;left:0;width:78vmax;height:26vmax;opacity:0;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.75),rgba(255,255,255,.28) 52%,transparent)}#veil.night i{background:radial-gradient(closest-side,rgba(168,190,226,.34),rgba(150,174,214,.13) 52%,transparent)}#veil.wait i{animation:veil 15s linear infinite}#veil i:nth-child(1){top:16%}#veil i:nth-child(2){top:44%;width:96vmax;animation-delay:-6s!important}#veil i:nth-child(3){top:66%;width:66vmax;animation-delay:-11s!important}@keyframes veil{0%{transform:translateX(-90vmax);opacity:0}18%{opacity:.55}80%{opacity:.55}100%{transform:translateX(110vmax);opacity:0}}@media (prefers-reduced-motion:reduce){#veil.wait i{animation:none}}html.pass #load{display:none!important}</style><div id="veil" aria-hidden="true"><i></i><i></i><i></i></div><script>try{var p=JSON.parse(sessionStorage.getItem("cat-room/pass")),v=document.getElementById("veil"),d=p&&Date.now()-p.at;if(p&&p.v===1&&p.to==="room"&&d<=6e4&&d>=-5e3){document.documentElement.classList.add("pass");v.className="on full "+({dusk:"dusk",night:"night"}[p.glow]||"day");setTimeout(function(){v.classList.add("wait")},900)}}catch(e){}</script><!--/veil-->
@@ -37,7 +60,7 @@ window.__memo = (() => {
     const left = () => IN + HOLD - (performance.now() - (t0 || performance.now())); if (!skip && left() > 0) await new Promise((r) => { wake = r; setTimeout(r, left()); }); clearTimeout(slow); if (!skip) { skip = true; await hide(OUT); } else await new Promise((r) => setTimeout(r, 360)); over = true; L.classList.remove("slow"); removeEventListener("keydown", key); } };
 })();</script>
 <noscript>這個頁面需要開啟 JavaScript。</noscript>
-<script src="assets/music/list.js?v=12260724"></script>
-<script src="assets/game.js?v=12260724"></script>
+<script src="assets/music/list.js?v=12261251"></script>
+<script src="assets/game.js?v=12261251"></script>
 </body>
 </html>
