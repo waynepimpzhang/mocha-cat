@@ -10,6 +10,7 @@
 | Poly Haven 貼圖 | 橡木、胡桃木、油漆、亞麻、麻布、絨毛、針織、格子布 | CC0 | https://polyhaven.com/textures |
 | ambientCG 貼圖 | 藤編（Wicker010A、Wicker013） | CC0 | https://ambientcg.com |
 | Stable Audio 3 | 在這台電腦上生成的全部音效（呼嚕、吃飯、倒水、風聲、樹葉和鳥、泉水、夜裡的蟲、細雨、蜜蜂、呵欠等） | Stability AI Community License；年營收一百萬美元以上的公司商用要另外取得授權 | https://stability.ai/license |
+| Open-Meteo 天氣資料 | 場景裡的雨、雲和風 | CC BY 4.0 | https://open-meteo.com |
 | 腳步聲 | step1–4，貓走路時的輕聲 | 自製，沒有外部素材 | `tools/sfx/level.py` 用程式合成 |
 | 貓叫聲 | 摩卡的叫聲 | 摩卡本尊的錄音，使用者提供 | `tools/sfx/mocha/` |
 | Allura | 「2025.7.13. I Miss You Mocha.」的字，開場和石頭上的刻字（只有這句話的向量路徑，沒有整套字體） | SIL OFL 1.1，全文在 `tools/memorial/OFL.txt` | https://fonts.google.com/specimen/Allura |

@@ -125,3 +125,4 @@ textarea { font:inherit; font-size:17px; line-height:26px; color:inherit; width:
 @media (max-height:480px) { #sheetWrap.start { padding-bottom:calc(12px + env(safe-area-inset-bottom)) } #sheetWrap.start #sheet { padding:12px 24px 8px } #sheetWrap.start .who { margin:4px 0 8px } #music { margin-top:4px } #sheetWrap.start .btn { min-height:44px } }
 .set #nick { width:180px; flex:none } .set .sub { text-wrap:balance } @media (max-width:400px) { .set #nick { width:136px } }
 .set .nb { font-style:normal; display:inline-block }
+#tags span.outL::before { content:'‹'; margin-right:2px }
